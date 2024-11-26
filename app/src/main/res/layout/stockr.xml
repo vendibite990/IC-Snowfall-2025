@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="500dp"
+    app:cardCornerRadius="30dp"
+    app:cardBackgroundColor="@color/black"
+    app:cardElevation="3dp"
+    android:layout_gravity="center"
+    android:layout_centerInParent="true"
+    app:cardUseCompatPadding="true">
+
+
+
+    <RelativeLayout
+        android:layout_width="450dp"
+        android:layout_height="500dp"
+        android:gravity="center_vertical"
+        android:orientation="vertical">
+
+
+        <LinearLayout
+            android:id="@+id/linearsock3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/dish3stockname"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:text="Dish 1 Stock : "
+                android:textColor="@android:color/white"
+                android:textSize="40dp" />
+
+            <EditText
+                android:id="@+id/dish3stock"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/edit_text"
+                android:ems="10"
+                android:fontFamily="@font/cantora_one"
+                android:layout_marginLeft="20dp"
+                android:gravity="center"
+                android:hint="00"
+                android:textColorHint="@color/Gray"
+                android:inputType="number"
+                android:textColor="@color/Black"
+                android:textSize="22dp" />
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/linearsock4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/linearsock3"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/dish4stockname"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:text="Dish 2 Stock : "
+                android:textColor="@android:color/white"
+                android:textSize="40dp" />
+
+            <EditText
+                android:id="@+id/dish4stock"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/edit_text"
+                android:ems="10"
+                android:layout_marginLeft="20dp"
+                android:fontFamily="@font/cantora_one"
+                android:gravity="center"
+                android:hint="00"
+                android:textColorHint="@color/Gray"
+                android:inputType="number"
+                android:textColor="@color/Black"
+                android:textSize="22dp" />
+
+
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/linearsock5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/linearsock4"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/dish5stockname"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:text="Dish 3 Stock : "
+                android:textColor="@android:color/white"
+                android:textSize="40dp" />
+
+            <EditText
+                android:id="@+id/dish5stock"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/edit_text"
+                android:ems="10"
+                android:layout_marginLeft="20dp"
+                android:fontFamily="@font/cantora_one"
+                android:gravity="center"
+                android:hint="00"
+                android:textColorHint="@color/Gray"
+                android:inputType="number"
+                android:textColor="@color/Black"
+                android:textSize="22dp" />
+
+
+        </LinearLayout>
+
+
+        <Button
+            android:id="@+id/savestock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/linearsock5"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="32dp"
+            android:layout_marginEnd="154dp"
+            android:layout_marginRight="144dp"
+            android:backgroundTint="@color/Green"
+            android:text="Save"
+            android:textColor="#fff"
+            android:textSize="36sp" />
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>
