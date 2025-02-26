@@ -16,7 +16,7 @@
         android:layout_centerHorizontal="true"
         android:layout_marginTop="10dp"
         android:layout_marginRight="20dp"
-        app:srcCompat="@drawable/mglogo" />
+        app:srcCompat="@drawable/splogo" />
 
     <RelativeLayout
         android:id="@+id/send"

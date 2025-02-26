@@ -1,8 +1,7 @@
 package com.example.MD;
 
-import androidx.appcompat.app.AlertDialog;
-import androidx.multidex.MultiDex;
-import androidx.multidex.MultiDexApplication;
+import static com.example.MD.Menu.hasordecode;
+import static com.example.MD.Menu.hasordecodeliststock;
 
 import android.app.Dialog;
 import android.app.ProgressDialog;
@@ -32,26 +31,25 @@ import android.widget.ScrollView;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 
-//import com.macroyau.blue2serial.BluetoothDeviceListDialog;
-//import com.macroyau.blue2serial.BluetoothSerial;
-//import com.macroyau.blue2serial.BluetoothSerialListener;
+import org.json.JSONException;
+import org.json.JSONObject;
+
 import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStream;
 import java.io.InputStreamReader;
+import java.io.OutputStream;
 import java.lang.ref.WeakReference;
 import java.net.HttpURLConnection;
 import java.net.URL;
 import java.text.BreakIterator;
-import java.util.concurrent.Executor;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
-import static com.example.MD.Menu.hasordecodeliststock;
-
 import pl.droidsonroids.gif.GifImageView;
-//import static com.example.MD.MainActivity.bluetoothSerialmain;
-import static com.example.MD.Menu.hasordecode;
 
 public class  TerminalActivity extends AppCompatActivity {
     TextView display;
@@ -86,11 +84,6 @@ public class  TerminalActivity extends AppCompatActivity {
     Context context;
     String Modelno, ModelName;
     Animation blink;
-    private HandleServer handleServer;
-    private TextView countdownTimer;
-    //private WheelView wheel;  // Assuming you have a WheelView for your wheel
-    private static final long COUNTDOWN_TIME = 60000; // 1 minute (60000ms)
-    private static final long COUNTDOWN_INTERVAL = 1000; // 1 second interval
 
 
     @Override
@@ -115,7 +108,7 @@ public class  TerminalActivity extends AppCompatActivity {
         blink = AnimationUtils.loadAnimation(getApplicationContext(), R.anim.anim_blink);
         SharedPreferences sharedPreferences = getSharedPreferences("p006", MODE_PRIVATE);
 
-        updatestock();
+       // updatestock();
 
         try {
             pleasewaitaudio = new MediaPlayer();
@@ -225,12 +218,62 @@ public class  TerminalActivity extends AppCompatActivity {
                                     cnt4++;
                                     if (cnt4 == 1) {
                                         String bitdata = hasordecode.get("D");
+                                        saveOrderToApi(bitdata);
                                         Log.e("Code", bitdata);
                                         // if UsbService was correctly binded, Send data
                                         //                                        sendCommandToServer.write(bitdata.getBytes());
                                         BreakIterator display = null;
                                         display.setText("");
                                     }
+                                }
+
+                                public void saveOrderToApi(String bitdata) {
+                                    ExecutorService executorService = Executors.newSingleThreadExecutor();
+
+                                    executorService.execute(() -> {
+                                        try {
+                                            // Replace with your API endpoint
+                                            URL url = new URL("http://10.42.0.1:5000/saveOrder");
+                                            Log.d("saveOrderToApi", "Connecting to URL: " + url.toString());
+
+                                            HttpURLConnection urlConnection = (HttpURLConnection) url.openConnection();
+                                            urlConnection.setRequestMethod("POST");
+                                            urlConnection.setRequestProperty("Content-Type", "application/json; utf-8");
+                                            urlConnection.setDoOutput(true);
+
+                                            // Prepare JSON data
+                                            JSONObject jsonObject = new JSONObject();
+                                            jsonObject.put("data", bitdata); // Send the bitdata under a key named "data"
+                                            String jsonData = jsonObject.toString();
+
+                                            // Write JSON data to the output stream
+                                            try (OutputStream outputStream = urlConnection.getOutputStream()) {
+                                                byte[] input = jsonData.getBytes("utf-8");
+                                                outputStream.write(input, 0, input.length);
+                                            }
+
+                                            int responseCode = urlConnection.getResponseCode();
+                                            Log.d("saveOrderToApi", "Response Code: " + responseCode);
+
+                                            if (responseCode == HttpURLConnection.HTTP_OK) {
+                                                InputStream inputStream = urlConnection.getInputStream();
+                                                BufferedReader reader = new BufferedReader(new InputStreamReader(inputStream));
+                                                StringBuilder response = new StringBuilder();
+                                                String line;
+                                                while ((line = reader.readLine()) != null) {
+                                                    response.append(line);
+                                                }
+
+                                                Log.d("saveOrderToApi", "Server Response: " + response.toString());
+                                            } else {
+                                                Log.e("saveOrderToApi", "Failed to save order. Response Code: " + responseCode);
+                                            }
+
+                                            urlConnection.disconnect();
+                                        } catch (IOException | JSONException e) {
+                                            Log.e("saveOrderToApi", "Error: " + e.getMessage());
+                                        }
+                                    });
                                 }
 
                             }, 5000);
@@ -241,6 +284,7 @@ public class  TerminalActivity extends AppCompatActivity {
                     }
                     if (receivedBitData.equals("B6")) {
                         try {
+                            orderlist.dismiss();
                             dialogsuccs.dismiss();
                             dialogsuccs6.dismiss();
                             dialogsuccs3.dismiss();
@@ -253,7 +297,7 @@ public class  TerminalActivity extends AppCompatActivity {
                         //showDialogProductYellow2();
                         cnt++;
                         if (cnt == 1) {
-    //                        display.setText("");
+                            //                        display.setText("");
 
                             try {
                                 dialogsuccs.dismiss();
@@ -273,7 +317,7 @@ public class  TerminalActivity extends AppCompatActivity {
 
                         showDialogProductYellow6();
                         try {
-    //                        dialogsuccs3.dismiss();
+                            //                        dialogsuccs3.dismiss();
                             Log.d("in the try of B3"," I am in try of B3 line 243");
                         } catch (Exception e) {
                             Log.d("error in B3",e.toString());
@@ -281,7 +325,8 @@ public class  TerminalActivity extends AppCompatActivity {
                     }
                     if (receivedBitData.equals("B5")) {
                         try {
-    //                        dialogsuccs1.dismiss();
+                            orderlist.dismiss();
+                            //                        dialogsuccs1.dismiss();
                             Log.d("in the try of B3"," I am in try of B3 line 243");
 
                         } catch (Exception e) {
@@ -344,6 +389,7 @@ public class  TerminalActivity extends AppCompatActivity {
                             cnt2++;
                             if (cnt2 == 1) {
                                 try {
+                                    orderlist.dismiss();
                                     thankyouaudio();
                                 } catch (Exception e) {
                                     Log.d("error in B10",e.toString());
@@ -361,8 +407,8 @@ public class  TerminalActivity extends AppCompatActivity {
 
                             //dialogsuccs33.dismiss();
                             firstordercomplted();
-    //                        dialogsuccs1.dismiss();
-    //                        dialogsuccs.dismiss();
+                            //                        dialogsuccs1.dismiss();
+                            //                        dialogsuccs.dismiss();
                         } catch (Exception e) {
                             Log.d("error in B12",e.toString());
 
@@ -379,19 +425,53 @@ public class  TerminalActivity extends AppCompatActivity {
                 }, 1000);
                 temp[0] = receivedBitData;
             }
-        private void firstordercomplted() {
-            Log.d("in somewhere", "I am in the firstordercompleted function");
+            private void firstordercomplted() {
 
-            try {
-                dishreadyaudio = new MediaPlayer();
-                dishreadyaudio = MediaPlayer.create(getApplicationContext(), R.raw.dishisready);
-                dishreadyaudio.setAudioStreamType(AudioManager.STREAM_MUSIC);
-                dishreadyaudio.setLooping(false);
-                dishreadyaudio.start();
-                // Pause the current thread for 4 seconds
-                Thread.sleep(4000);
 
-                dishreadyaudio.setOnCompletionListener(new MediaPlayer.OnCompletionListener() {
+                Log.d("in somewhere", "I am in the firstordercompleted function");
+                try {
+                    Log.d("Debug", "Initializing orderlist dialog.");
+
+                    runOnUiThread(() -> {
+                        orderlist = new Dialog(context);
+                        orderlist.requestWindowFeature(Window.FEATURE_NO_TITLE);
+                        orderlist.setContentView(R.layout.ordernamelist);
+                        orderlist.getWindow().setBackgroundDrawable(new ColorDrawable(android.graphics.Color.TRANSPARENT));
+                        orderlist.setCancelable(true);
+
+                        WindowManager.LayoutParams lp = new WindowManager.LayoutParams();
+                        lp.copyFrom(orderlist.getWindow().getAttributes());
+                        lp.width = WindowManager.LayoutParams.WRAP_CONTENT;
+                        lp.height = WindowManager.LayoutParams.WRAP_CONTENT;
+                        orderlist.getWindow().setAttributes(lp);
+
+                        TextView textView = orderlist.findViewById(R.id.orderlist);
+                        if (textView != null) {
+                            textView.setText("Order Completed ");
+                        } else {
+                            Log.d("Debug", "TextView orderlist is null.");
+                        }
+
+                        orderlist.show();
+
+                        Log.d("Debug", "Dialog displayed successfully.");
+                    });
+                } catch (Exception e) {
+                    Log.d("Debug", "Error displaying dialog: " + e.toString());
+                }
+                try {
+
+
+                    dishreadyaudio = new MediaPlayer();
+                    dishreadyaudio = MediaPlayer.create(getApplicationContext(), R.raw.orderready);
+                    dishreadyaudio.setAudioStreamType(AudioManager.STREAM_MUSIC);
+                    dishreadyaudio.setLooping(false);
+                    dishreadyaudio.start();
+
+                    // Pause the current thread for 2 seconds
+                    Thread.sleep(4000);
+
+                    dishreadyaudio.setOnCompletionListener(new MediaPlayer.OnCompletionListener() {
                         @Override
                         public void onCompletion(MediaPlayer mp) {
                             if (mp != null) {
@@ -856,23 +936,37 @@ public class  TerminalActivity extends AppCompatActivity {
 
         dialogpleasewait.show();
     }
-
     private void orderlist() {
-        orderlist = new Dialog(this);
-        orderlist.requestWindowFeature(Window.FEATURE_NO_TITLE); // before
-        orderlist.setContentView(R.layout.ordernamelist);
-        orderlist.getWindow().setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
-        orderlist.setCancelable(true);
+        try {
+            Log.d("Debug", "Initializing orderlist dialog.");
 
-        WindowManager.LayoutParams lp = new WindowManager.LayoutParams();
-        lp.copyFrom(orderlist.getWindow().getAttributes());
-        lp.width = WindowManager.LayoutParams.WRAP_CONTENT;
-        lp.height = WindowManager.LayoutParams.WRAP_CONTENT;
+            runOnUiThread(() -> {
+                orderlist = new Dialog(this);
+                orderlist.requestWindowFeature(Window.FEATURE_NO_TITLE);
+                orderlist.setContentView(R.layout.ordernamelist);
+                orderlist.getWindow().setBackgroundDrawable(new ColorDrawable(android.graphics.Color.TRANSPARENT));
+                orderlist.setCancelable(true);
 
-        TextView textView = orderlist.findViewById(R.id.orderlist);
-        textView.setText("Dish " + cnt + " Completed ");
+                WindowManager.LayoutParams lp = new WindowManager.LayoutParams();
+                lp.copyFrom(orderlist.getWindow().getAttributes());
+                lp.width = WindowManager.LayoutParams.WRAP_CONTENT;
+                lp.height = WindowManager.LayoutParams.WRAP_CONTENT;
+                orderlist.getWindow().setAttributes(lp);
 
-        orderlist.show();
+                TextView textView = orderlist.findViewById(R.id.orderlist);
+                if (textView != null) {
+                    textView.setText("Order Completed ");
+                } else {
+                    Log.d("Debug", "TextView orderlist is null.");
+                }
+
+                orderlist.show();
+
+                Log.d("Debug", "Dialog displayed successfully.");
+            });
+        } catch (Exception e) {
+            Log.d("Debug", "Error displaying dialog: " + e.toString());
+        }
     }
 
     private void stockover() {
@@ -997,13 +1091,8 @@ public class  TerminalActivity extends AppCompatActivity {
         executorService.execute(() -> {
             String result;
             try {
-                // Initialize HandleServer with context
-                handleServer = new HandleServer(this);
-                String serverip = handleServer.getmyip();
-                Log.d("bits",command.toString());
-                Log.d("ipseverlsdj","this is server ip:"+serverip);
                 // Construct the URL for sending the command
-                String urlString = "http://" + "192.168.1.18" + ":" + 5000 + "/sendbits?bits=" + new String(command);
+                String urlString = "http://" + "10.42.0.1" + ":" + 5000 + "/sendbits?bits=" + new String(command);
                 URL url = new URL(urlString);
                 HttpURLConnection urlConnection = (HttpURLConnection) url.openConnection();
                 urlConnection.setRequestMethod("GET");
@@ -1032,7 +1121,6 @@ public class  TerminalActivity extends AppCompatActivity {
             });
         });
     }
-//    -------------------
 
     public interface CommandCallback {
         void onResult(String result);
@@ -1043,13 +1131,8 @@ public class  TerminalActivity extends AppCompatActivity {
             executorService.execute(() -> {
                 String result;
                 try {
-                    // Initialize HandleServer with context
-                    // Pass context to HandleServer
-                    handleServer = new HandleServer(this);
-                    String serverip = handleServer.getmyip();
-                    Log.d("Server IP", "Server IP is: " + serverip);
                     // Construct the URL for sending the command
-                    String urlString = "http://" + "192.168.1.18" + ":" + 5000 + "/getbits";
+                    String urlString = "http://" + "10.42.0.1" + ":" + 5000 + "/getbits";
                     URL url = new URL(urlString);
                     HttpURLConnection urlConnection = (HttpURLConnection) url.openConnection();
                     urlConnection.setRequestMethod("GET");
@@ -1089,5 +1172,3 @@ public class  TerminalActivity extends AppCompatActivity {
         }
     }
 }
-
-
