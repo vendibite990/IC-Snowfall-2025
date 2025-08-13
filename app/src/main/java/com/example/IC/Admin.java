@@ -261,25 +261,24 @@ public class Admin extends AppCompatActivity {
 
         String dish11stts = sharedPreferences.getString("dishstatus11","");
         dish11status.setText(dish11stts);
-
         String dish12stts = sharedPreferences.getString("dishstatus12","");
-        dish11status.setText(dish12stts);
+        dish12status.setText(dish12stts);
         String dish13stts = sharedPreferences.getString("dishstatus13","");
-        dish11status.setText(dish13stts);
+        dish13status.setText(dish13stts);
         String dish14stts = sharedPreferences.getString("dishstatus14","");
-        dish11status.setText(dish14stts);
+        dish14status.setText(dish14stts);
         String dish15stts = sharedPreferences.getString("dishstatus15","");
-        dish11status.setText(dish15stts);
+        dish15status.setText(dish15stts);
         String dish16stts = sharedPreferences.getString("dishstatus16","");
-        dish11status.setText(dish16stts);
+        dish16status.setText(dish16stts);
         String dish17stts = sharedPreferences.getString("dishstatus17","");
-        dish11status.setText(dish17stts);
+        dish17status.setText(dish17stts);
         String dish18stts = sharedPreferences.getString("dishstatus18","");
-        dish11status.setText(dish18stts);
+        dish18status.setText(dish18stts);
         String dish19stts = sharedPreferences.getString("dishstatus19","");
-        dish11status.setText(dish19stts);
+        dish19status.setText(dish19stts);
         String dish20stts = sharedPreferences.getString("dishstatus20","");
-        dish11status.setText(dish20stts);
+        dish20status.setText(dish20stts);
 
 
         if (dish1stts.equals("enable"))

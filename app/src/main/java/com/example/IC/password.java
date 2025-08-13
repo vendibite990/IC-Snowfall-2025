@@ -26,7 +26,7 @@ public class password extends AppCompatActivity {
 
         if (passcodeView != null) {
             passcodeView.setPasscodeLength(4) // Set passcode length to 4 digits
-                    .setLocalPasscode("1234") // Example passcode
+                    .setLocalPasscode("7890") // Example passcode
                     .setListener(new PasscodeView.PasscodeViewListener() {
                         @Override
                         public void onFail() {

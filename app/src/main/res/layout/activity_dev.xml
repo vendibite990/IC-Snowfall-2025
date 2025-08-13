@@ -1,4 +1,4 @@
-<RelativeLayout
+ <RelativeLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -8,78 +8,94 @@
     android:padding="10dp"
     tools:context=".Dev">
 
-    <!-- Home Button -->
     <Button
         android:id="@+id/home"
         android:layout_width="100dp"
         android:layout_height="100dp"
         android:layout_marginTop="30dp"
         android:layout_marginLeft="30dp"
-        android:background="@drawable/devback" />
+        android:background="@drawable/green_back" />
 
     <!-- Title -->
+
+    <!-- Main Container -->
     <TextView
         android:id="@+id/textView"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+
+        android:layout_marginTop="60dp"
+
         android:layout_centerHorizontal="true"
-        android:layout_marginTop="20dp"
+
+        android:padding="5dp"
         android:text="SET UP YOUR MACHINE"
         android:textColor="@color/black"
         android:textSize="33sp" />
 
-    <!-- Main Container -->
     <LinearLayout
         android:id="@+id/menu_mainlinear"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_below="@id/textView"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentRight="true"
         android:layout_marginTop="40dp"
-        android:orientation="vertical"
-        android:padding="20dp"
-        android:gravity="center_horizontal">
-
-        <!-- Mobile Number Section -->
+        android:layout_marginEnd="1dp"
+        android:layout_marginRight="1dp"
+        android:orientation="vertical">
         <LinearLayout
             android:id="@+id/Mobileno"
-            android:layout_width="match_parent"
+            android:layout_width="700dp"
             android:layout_height="wrap_content"
+
             android:layout_marginTop="16dp"
-            android:orientation="vertical">
+            android:layout_marginRight="16dp"
+            android:orientation="horizontal">
 
             <TextView
                 android:id="@+id/phone"
-                android:layout_width="wrap_content"
+                android:layout_width="270dp"
                 android:layout_height="wrap_content"
+
                 android:fontFamily="@font/cantora_one"
                 android:padding="5dp"
                 android:text="Mobile No:"
                 android:textColor="@color/black"
                 android:textSize="28sp" />
 
+            <!-- Mobile Number Input -->
             <TextView
                 android:id="@+id/moid"
-                android:layout_width="match_parent"
+                android:layout_width="60dp"
                 android:layout_height="wrap_content"
+                android:layout_weight="1"
                 android:fontFamily="@font/cantora_one"
                 android:padding="5dp"
-                android:text="Mo no"
+                android:text="Mo  no"
                 android:textColor="@color/black"
                 android:textSize="30sp" />
         </LinearLayout>
-
-        <!-- Machine ID Section -->
+        <!-- Email and Password Section -->
         <LinearLayout
             android:id="@+id/menu_linear1"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_width="700dp"
+            android:layout_height="50dp"
             android:layout_marginTop="16dp"
-            android:orientation="vertical">
+            android:layout_centerHorizontal="true"
+
+            android:orientation="horizontal">
+
+            <!-- Email Label -->
+
+            <!-- Email Input -->
 
             <TextView
-                android:id="@+id/email_label"
-                android:layout_width="wrap_content"
+                android:id="@+id/machinelabel"
+                android:layout_width="60dp"
                 android:layout_height="wrap_content"
+                android:layout_weight="1"
                 android:fontFamily="@font/cantora_one"
                 android:padding="5dp"
                 android:text="Machine ID:"
@@ -87,45 +103,53 @@
                 android:textSize="28sp" />
 
             <EditText
-                android:id="@+id/editemail"
-                android:layout_width="match_parent"
+                android:id="@+id/machineid"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
+                android:layout_weight="2"
                 android:background="@drawable/edittext"
                 android:fontFamily="@font/cantora_one"
                 android:hint="Enter Machine ID"
-                android:inputType="textEmailAddress"
+                android:inputType="text"
                 android:padding="8dp"
                 android:singleLine="true"
                 android:textColor="@color/black"
-                android:textSize="25sp" />
+                android:textSize="25sp"
+                android:focusable="true" />
+
         </LinearLayout>
 
-        <!-- Machine Name Section -->
+        <!-- Password Section -->
         <LinearLayout
             android:id="@+id/password_section"
-            android:layout_width="match_parent"
+            android:layout_width="700dp"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:orientation="vertical">
 
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <!-- Password Label -->
             <TextView
-                android:id="@+id/password_label"
-                android:layout_width="wrap_content"
+                android:id="@+id/machinename_label"
+                android:layout_width="60dp"
                 android:layout_height="wrap_content"
+                android:layout_weight="1"
                 android:fontFamily="@font/cantora_one"
                 android:padding="5dp"
                 android:text="Machine Name:"
                 android:textColor="@color/black"
                 android:textSize="28sp" />
 
+            <!-- Password Input -->
             <EditText
-                android:id="@+id/editpass"
-                android:layout_width="match_parent"
+                android:id="@+id/editname"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
+                android:layout_weight="2"
                 android:background="@drawable/edittext"
                 android:fontFamily="@font/cantora_one"
-                android:hint="Machine Name"
-                android:inputType="text"
+                android:hint="Mashine name"
+
                 android:maxLength="10"
                 android:padding="8dp"
                 android:singleLine="true"
@@ -133,15 +157,20 @@
                 android:textSize="25sp" />
         </LinearLayout>
 
-        <!-- Save Button -->
+
+
         <Button
             android:id="@+id/save_button"
-            android:layout_width="200dp"
+            android:layout_width="150dp"
             android:layout_height="70dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginLeft="350dp"
             android:layout_marginTop="40dp"
             android:background="@drawable/rectangle"
             android:backgroundTint="@color/GreenYellow"
             android:text="Save"
-            android:textSize="25sp" />
+            android:textSize="25sp"/>
+
+
     </LinearLayout>
 </RelativeLayout>

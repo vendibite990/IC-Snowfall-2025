@@ -3,9 +3,10 @@ package com.example.IC;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Bundle;
-import android.view.View;
+import android.util.Log;
 import android.view.Window;
 import android.view.WindowManager;
+import android.widget.Button;
 import android.widget.EditText;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -14,9 +15,9 @@ import androidx.appcompat.app.AppCompatActivity;
 
 public class Dev extends AppCompatActivity {
 
-    private TextView textView1, textView2, textView3,editMobile,textMobile,saveButton,textviewph,adminbtn;
-    private EditText editText1, editText2, editText3;
-
+    private TextView textviewph;
+    private EditText editText1, editText2; // Machine ID
+    private Button saveButton, homeButton;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -24,52 +25,64 @@ public class Dev extends AppCompatActivity {
         requestWindowFeature(Window.FEATURE_NO_TITLE);
         getWindow().setFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN,
                 WindowManager.LayoutParams.FLAG_FULLSCREEN);
-        if (getSupportActionBar()!=null){
+        if (getSupportActionBar() != null) {
             getSupportActionBar().hide();
         }
         setContentView(R.layout.activity_dev);
-        textviewph= findViewById(R.id.moid);
-        textMobile = findViewById(R.id.phone); // TextView for label (not needed to update, but here for reference)
-        saveButton = findViewById(R.id.save_button); // Button to save mobile number
-        adminbtn = findViewById(R.id.home);
 
+        // Initialize UI elements
+        textviewph = findViewById(R.id.moid);
+        editText1 = findViewById(R.id.machineid); // Machine ID input
+        saveButton = findViewById(R.id.save_button);
+        editText2 = findViewById(R.id.editname);
+        homeButton = findViewById(R.id.home); // Button to go to Admin
 
-        // Initialize TextViews
-        textView1 = findViewById(R.id.email_label);
-        textView2 = findViewById(R.id.password_label);
-
-        // Initialize EditTexts
-        editText1 = findViewById(R.id.editemail);
-        editText2 = findViewById(R.id.editpass);
-        adminbtn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                // Navigate to the main screen
-                Intent intent = new Intent(Dev.this, Admin.class);
-                intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_NEW_TASK);
-                startActivity(intent);
-                finish(); // This will finish the current activity and remove it from the back stack
-            }
-        });
-
+        // Load saved values
         SharedPreferences sharedPreferences = getSharedPreferences("p006", MODE_PRIVATE);
         String savedPhone = sharedPreferences.getString("phone", "");
-        textviewph.setText(savedPhone);  // Display the saved mobile number if exists
+        String savedMachineId = sharedPreferences.getString("machineId", "");
+        String savedMachinename = sharedPreferences.getString("machinename", "");
+
+        // Display saved values in UI
+        textviewph.setText(savedPhone); // Phone number
+        editText1.setText(savedMachineId); // Machine ID
+        editText2.setText(savedMachinename);
+
+        // Save button logic
         saveButton.setOnClickListener(view -> {
-            String mobileNumber = textviewph.getText().toString();
+            String mobileNumber = textviewph.getText().toString().trim();
+            String machineId = editText1.getText().toString().trim();
+            String machinename = editText2.getText().toString().trim();
 
-            // Validate the mobile number length (10 digits)
-            if (mobileNumber.length() == 10) {
-                // Save the mobile number using SharedPreferences
-                SharedPreferences.Editor editor = sharedPreferences.edit();
-                editor.putString("phone", mobileNumber);
-                editor.apply();  // Apply changes
-
-                Toast.makeText(this, "Mobile number saved!", Toast.LENGTH_SHORT).show();
-            } else {
-                Toast.makeText(this, "Please enter a valid 10-digit mobile number.", Toast.LENGTH_SHORT).show();
+            // Validate Machine ID
+            if (machineId.isEmpty()) {
+                Toast.makeText(this, "Please enter a valid Machine ID.", Toast.LENGTH_SHORT).show();
+                return;
             }
+
+            // Validate mobile number if entered
+            if (!mobileNumber.isEmpty() && !mobileNumber.matches("\\d{10}")) { // Only validate if the mobile number is not empty
+                Toast.makeText(this, "Please enter a valid 10-digit mobile number.", Toast.LENGTH_SHORT).show();
+                return;
+            }
+
+            // Save Machine ID, Phone, and Machine Name in SharedPreferences
+            SharedPreferences.Editor editor = sharedPreferences.edit();
+            editor.putString("phone", mobileNumber);  // Optional phone number
+            editor.putString("machineId", machineId);
+            editor.putString("machinename", machinename);
+            editor.apply(); // Save asynchronously
+
+            Log.d("DevActivity", "Phone Number saved: " + mobileNumber);
+            Log.d("DevActivity", "Machine ID saved: " + machineId);
+            Toast.makeText(this, "Machine ID saved successfully!", Toast.LENGTH_SHORT).show();
         });
 
+        // Home button logic to navigate to Admin activity
+        homeButton.setOnClickListener(view -> {
+            Intent intent = new Intent(Dev.this, Admin.class);
+            startActivity(intent);
+        });
     }
 }
+

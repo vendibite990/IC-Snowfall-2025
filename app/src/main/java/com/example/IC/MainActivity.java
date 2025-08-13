@@ -339,21 +339,21 @@ private void checkAndRequestPermissions() {
                             }
                         } else if (finalIsB3Ready) {
                             Log.d("isUrlReady", "B3 detected: Retrying in 30 seconds...");
-                            wifiimg.setVisibility(View.VISIBLE);
-                            freemode.setVisibility(View.INVISIBLE);
-                            freemode.clearAnimation();
-                            ordernow.setVisibility(View.INVISIBLE);
-                            ordernow.clearAnimation();
+//                            wifiimg.setVisibility(View.VISIBLE);
+//                            freemode.setVisibility(View.INVISIBLE);
+//                            freemode.clearAnimation();
+//                            ordernow.setVisibility(View.INVISIBLE);
+//                            ordernow.clearAnimation();
 
                             // Retry after 30 seconds
                             new Handler(Looper.getMainLooper()).postDelayed(this, 30000);
                         } else if (finalIsServerUnavailable) {
                             Log.d("isUrlReady", "Server unavailable: Retrying in 30 seconds...");
-                            wifiimg.setVisibility(View.VISIBLE);
-                            freemode.setVisibility(View.INVISIBLE);
-                            freemode.clearAnimation();
-                            ordernow.setVisibility(View.INVISIBLE);
-                            ordernow.clearAnimation();
+//                            wifiimg.setVisibility(View.VISIBLE);
+//                            freemode.setVisibility(View.INVISIBLE);
+//                            freemode.clearAnimation();
+//                            ordernow.setVisibility(View.INVISIBLE);
+//                            ordernow.clearAnimation();
 
                             // Retry after 30 seconds
                             new Handler(Looper.getMainLooper()).postDelayed(this, 30000);

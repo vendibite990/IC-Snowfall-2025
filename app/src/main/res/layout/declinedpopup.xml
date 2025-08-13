@@ -22,7 +22,7 @@
             android:layout_height="90dp"
             android:id="@+id/logo"
             android:layout_centerHorizontal="true"
-            android:background="@drawable/c_logo"/>
+            android:background="@drawable/snowballlogo"/>
 
 
 

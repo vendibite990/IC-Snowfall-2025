@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/icbgmain"
+    android:background="@color/LightPink"
     android:id="@+id/mainl"
     tools:context=".MainActivity">
     <ImageView
@@ -12,10 +12,8 @@
         android:layout_width="495dp"
         android:layout_height="450dp"
         android:layout_centerHorizontal="true"
-        android:layout_marginTop="240dp"
-
+        android:layout_marginTop="300dp"
         android:layout_marginRight="6dp"
-
         android:visibility="gone"
         android:background="@drawable/wifi" />
 
@@ -161,9 +159,9 @@
         android:layout_alignParentEnd="true"
         android:layout_alignParentRight="true"
         android:layout_alignParentBottom="true"
-        android:layout_marginEnd="0dp"
-        android:layout_marginRight="0dp"
-        android:layout_marginBottom="5dp"
+        android:layout_marginEnd="38dp"
+        android:layout_marginRight="38dp"
+        android:layout_marginBottom="18dp"
 
         android:orientation="horizontal">
 
@@ -180,4 +178,16 @@
 
         </LinearLayout>
     </LinearLayout>
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="34dp"
+        android:layout_marginEnd="49dp"
+        android:layout_marginRight="49dp"
+        app:srcCompat="@drawable/snowballlogo" />
 </RelativeLayout>

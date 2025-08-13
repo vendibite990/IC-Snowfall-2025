@@ -548,7 +548,6 @@ public class Menu extends AppCompatActivity {
 
 
         SharedPreferences sharedPreferences = getSharedPreferences("p006", MODE_PRIVATE);
-        mailid = sharedPreferences.getString("email", "");
         password = sharedPreferences.getString("password", "");
         //dish rate
         dish1rate = sharedPreferences.getString("dish1rate", "");
@@ -782,7 +781,8 @@ public class Menu extends AppCompatActivity {
             @Override
             public void afterTextChanged(Editable s) {
                 // Calculate total of all dishes after the text is changed
-                double total1 = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total;
+                double total1 = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total1));
             }
         });
@@ -835,7 +835,8 @@ public class Menu extends AppCompatActivity {
             @Override
             public void afterTextChanged(Editable s) {
                 // Update the total after text change
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total;
+                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -886,7 +887,8 @@ public class Menu extends AppCompatActivity {
             @Override
             public void afterTextChanged(Editable s) {
                 // Update the total after text change
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total;
+                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -933,7 +935,8 @@ public class Menu extends AppCompatActivity {
             @Override
             public void afterTextChanged(Editable s) {
                 // Update the total after text change
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total;
+                double total =dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -979,7 +982,8 @@ public class Menu extends AppCompatActivity {
             @Override
             public void afterTextChanged(Editable s) {
                 // Update the total after text change
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total;
+                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -1033,7 +1037,8 @@ public class Menu extends AppCompatActivity {
             @Override
             public void afterTextChanged(Editable s) {
                 // Update the total after text change
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total + dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total;
+                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -1080,7 +1085,8 @@ public class Menu extends AppCompatActivity {
             @Override
             public void afterTextChanged(Editable s) {
                 // Update the total after text change
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total + dish6_total + dish7_total+ dish8_total+ dish9_total+ dish10_total;
+                double total =dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -1131,7 +1137,8 @@ public class Menu extends AppCompatActivity {
             @Override
             public void afterTextChanged(Editable s) {
                 // Update the total after text change
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total + dish6_total + dish7_total + dish8_total;
+                double total =dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -1181,7 +1188,8 @@ public class Menu extends AppCompatActivity {
             @Override
             public void afterTextChanged(Editable s) {
                 // Update the total after text change
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total + dish6_total + dish7_total + dish8_total + dish9_total + dish10_total;
+                double total =dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -1232,7 +1240,8 @@ public class Menu extends AppCompatActivity {
             @Override
             public void afterTextChanged(Editable s) {
                 // Update the total after text change
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total + dish6_total + dish7_total + dish8_total + dish9_total + dish10_total;
+                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -1261,9 +1270,8 @@ public class Menu extends AppCompatActivity {
 
             @Override
             public void afterTextChanged(Editable s) {
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total +
-                        dish6_total + dish7_total + dish8_total + dish9_total + dish10_total +
-                        dish11_total;
+                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -1291,9 +1299,8 @@ public class Menu extends AppCompatActivity {
 
             @Override
             public void afterTextChanged(Editable s) {
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total +
-                        dish6_total + dish7_total + dish8_total + dish9_total + dish10_total +
-                        dish11_total + dish12_total;
+                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -1322,9 +1329,8 @@ public class Menu extends AppCompatActivity {
 
             @Override
             public void afterTextChanged(Editable s) {
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total +
-                        dish6_total + dish7_total + dish8_total + dish9_total + dish10_total +
-                        dish11_total + dish12_total + dish13_total;
+                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -1353,9 +1359,8 @@ public class Menu extends AppCompatActivity {
 
             @Override
             public void afterTextChanged(Editable s) {
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total +
-                        dish6_total + dish7_total + dish8_total + dish9_total + dish10_total +
-                        dish11_total + dish12_total + dish13_total + dish14_total;
+                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -1384,9 +1389,8 @@ public class Menu extends AppCompatActivity {
 
             @Override
             public void afterTextChanged(Editable s) {
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total +
-                        dish6_total + dish7_total + dish8_total + dish9_total + dish10_total +
-                        dish11_total + dish12_total + dish13_total + dish14_total + dish15_total;
+                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -1415,9 +1419,8 @@ public class Menu extends AppCompatActivity {
 
             @Override
             public void afterTextChanged(Editable s) {
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total +
-                        dish6_total + dish7_total + dish8_total + dish9_total + dish10_total +
-                        dish11_total + dish12_total + dish13_total + dish14_total + dish15_total + dish16_total;
+                double total =dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -1445,10 +1448,8 @@ public class Menu extends AppCompatActivity {
 
             @Override
             public void afterTextChanged(Editable s) {
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total +
-                        dish6_total + dish7_total + dish8_total + dish9_total + dish10_total +
-                        dish11_total + dish12_total + dish13_total + dish14_total + dish15_total +
-                        dish16_total + dish17_total;
+                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -1477,10 +1478,8 @@ public class Menu extends AppCompatActivity {
 
             @Override
             public void afterTextChanged(Editable s) {
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total +
-                        dish6_total + dish7_total + dish8_total + dish9_total + dish10_total +
-                        dish11_total + dish12_total + dish13_total + dish14_total + dish15_total +
-                        dish16_total + dish17_total + dish18_total;
+                double total =dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -1509,10 +1508,8 @@ public class Menu extends AppCompatActivity {
 
             @Override
             public void afterTextChanged(Editable s) {
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total +
-                        dish6_total + dish7_total + dish8_total + dish9_total + dish10_total +
-                        dish11_total + dish12_total + dish13_total + dish14_total + dish15_total +
-                        dish16_total + dish17_total + dish18_total + dish19_total;
+                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -1541,10 +1538,8 @@ public class Menu extends AppCompatActivity {
 
             @Override
             public void afterTextChanged(Editable s) {
-                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total +
-                        dish6_total + dish7_total + dish8_total + dish9_total + dish10_total +
-                        dish11_total + dish12_total + dish13_total + dish14_total + dish15_total +
-                        dish16_total + dish17_total + dish18_total + dish19_total + dish20_total;
+                double total = dish1_total + dish2_total + dish3_total + dish4_total + dish5_total+ dish6_total+ dish7_total+ dish8_total+ dish9_total+ dish10_total
+                        + dish11_total+ dish12_total+ dish13_total+ dish14_total+ dish15_total+ dish16_total+ dish17_total+ dish18_total+ dish19_total+ dish20_total;
                 menu_total.setText(String.format("%.2f", total));
             }
         });
@@ -1564,6 +1559,16 @@ public class Menu extends AppCompatActivity {
                 img8.clearAnimation();
                 img9.clearAnimation();
                 img10.clearAnimation();
+                img11.clearAnimation();
+                img12.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
 
                 // Play click sound
                 try {
@@ -1609,6 +1614,16 @@ public class Menu extends AppCompatActivity {
                 img8.clearAnimation();
                 img9.clearAnimation();
                 img10.clearAnimation();
+                img11.clearAnimation();
+                img12.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
 
                 // Play click sound
                 try {
@@ -1654,6 +1669,16 @@ public class Menu extends AppCompatActivity {
                 img8.clearAnimation();
                 img9.clearAnimation();
                 img10.clearAnimation();
+                img11.clearAnimation();
+                img12.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
 
                 // Play click sound
                 try {
@@ -1699,6 +1724,16 @@ public class Menu extends AppCompatActivity {
                 img8.clearAnimation();
                 img9.clearAnimation();
                 img10.clearAnimation();
+                img11.clearAnimation();
+                img12.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
 
                 // Play click sound
                 try {
@@ -1745,7 +1780,16 @@ public class Menu extends AppCompatActivity {
                 img8.clearAnimation();
                 img9.clearAnimation();
                 img10.clearAnimation();
-
+                img11.clearAnimation();
+                img12.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
                 try {
                     mMediaPlayer = MediaPlayer.create(getApplicationContext(), R.raw.click);
                     mMediaPlayer.start();
@@ -1788,6 +1832,16 @@ public class Menu extends AppCompatActivity {
                 img8.clearAnimation();
                 img9.clearAnimation();
                 img10.clearAnimation();
+                img11.clearAnimation();
+                img12.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
 
                 try {
                     mMediaPlayer = MediaPlayer.create(getApplicationContext(), R.raw.click);
@@ -1831,7 +1885,16 @@ public class Menu extends AppCompatActivity {
                 img8.clearAnimation();
                 img9.clearAnimation();
                 img10.clearAnimation();
-
+                img11.clearAnimation();
+                img12.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
                 // Play click sound
                 try {
                     mMediaPlayer = MediaPlayer.create(getApplicationContext(), R.raw.click);
@@ -1876,6 +1939,16 @@ public class Menu extends AppCompatActivity {
                 img7.clearAnimation();
                 img9.clearAnimation();
                 img10.clearAnimation();
+                img11.clearAnimation();
+                img12.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
 
                 // Play click sound
                 try {
@@ -1921,6 +1994,16 @@ public class Menu extends AppCompatActivity {
                 img7.clearAnimation();
                 img8.clearAnimation();
                 img10.clearAnimation();
+                img11.clearAnimation();
+                img12.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
 
                 // Play click sound
                 try {
@@ -1966,6 +2049,16 @@ public class Menu extends AppCompatActivity {
                 img7.clearAnimation();
                 img8.clearAnimation();
                 img9.clearAnimation();
+                img11.clearAnimation();
+                img12.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
 
                 // Play click sound
                 try {
@@ -2000,10 +2093,25 @@ public class Menu extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 img11.startAnimation(blink);
-                img1.clearAnimation(); img2.clearAnimation(); img3.clearAnimation(); img4.clearAnimation();
-                img5.clearAnimation(); img6.clearAnimation(); img7.clearAnimation(); img8.clearAnimation();
-                img9.clearAnimation(); img10.clearAnimation();
-
+                img1.clearAnimation();
+                img2.clearAnimation();
+                img3.clearAnimation();
+                img4.clearAnimation();
+                img5.clearAnimation();
+                img6.clearAnimation();
+                img7.clearAnimation();
+                img8.clearAnimation();
+                img9.clearAnimation();
+                img10.clearAnimation();
+                img12.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
                 try {
                     mMediaPlayer = MediaPlayer.create(getApplicationContext(), R.raw.click);
                     mMediaPlayer.start();
@@ -2032,9 +2140,25 @@ public class Menu extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 img12.startAnimation(blink);
-                img1.clearAnimation(); img2.clearAnimation(); img3.clearAnimation(); img4.clearAnimation();
-                img5.clearAnimation(); img6.clearAnimation(); img7.clearAnimation(); img8.clearAnimation();
-                img9.clearAnimation(); img10.clearAnimation(); img11.clearAnimation();
+                img1.clearAnimation();
+                img2.clearAnimation();
+                img3.clearAnimation();
+                img4.clearAnimation();
+                img5.clearAnimation();
+                img6.clearAnimation();
+                img7.clearAnimation();
+                img8.clearAnimation();
+                img9.clearAnimation();
+                img10.clearAnimation();
+                img11.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
 
                 try {
                     mMediaPlayer = MediaPlayer.create(getApplicationContext(), R.raw.click);
@@ -2066,9 +2190,25 @@ public class Menu extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 img13.startAnimation(blink);
-                img1.clearAnimation(); img2.clearAnimation(); img3.clearAnimation(); img4.clearAnimation();
-                img5.clearAnimation(); img6.clearAnimation(); img7.clearAnimation(); img8.clearAnimation();
-                img9.clearAnimation(); img10.clearAnimation(); img11.clearAnimation(); img12.clearAnimation();
+                img1.clearAnimation();
+                img2.clearAnimation();
+                img3.clearAnimation();
+                img4.clearAnimation();
+                img5.clearAnimation();
+                img6.clearAnimation();
+                img7.clearAnimation();
+                img8.clearAnimation();
+                img9.clearAnimation();
+                img10.clearAnimation();
+                img11.clearAnimation();
+                img12.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
 
                 try {
                     mMediaPlayer = MediaPlayer.create(getApplicationContext(), R.raw.click);
@@ -2098,10 +2238,25 @@ public class Menu extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 img14.startAnimation(blink);
-                img1.clearAnimation(); img2.clearAnimation(); img3.clearAnimation(); img4.clearAnimation();
-                img5.clearAnimation(); img6.clearAnimation(); img7.clearAnimation(); img8.clearAnimation();
-                img9.clearAnimation(); img10.clearAnimation(); img11.clearAnimation(); img12.clearAnimation();
+                img1.clearAnimation();
+                img2.clearAnimation();
+                img3.clearAnimation();
+                img4.clearAnimation();
+                img5.clearAnimation();
+                img6.clearAnimation();
+                img7.clearAnimation();
+                img8.clearAnimation();
+                img9.clearAnimation();
+                img10.clearAnimation();
+                img11.clearAnimation();
+                img12.clearAnimation();
                 img13.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
 
                 try {
                     mMediaPlayer = MediaPlayer.create(getApplicationContext(), R.raw.click);
@@ -2130,10 +2285,25 @@ public class Menu extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 img15.startAnimation(blink);
-                img1.clearAnimation(); img2.clearAnimation(); img3.clearAnimation(); img4.clearAnimation();
-                img5.clearAnimation(); img6.clearAnimation(); img7.clearAnimation(); img8.clearAnimation();
-                img9.clearAnimation(); img10.clearAnimation(); img11.clearAnimation(); img12.clearAnimation();
-                img13.clearAnimation(); img14.clearAnimation();
+                img1.clearAnimation();
+                img2.clearAnimation();
+                img3.clearAnimation();
+                img4.clearAnimation();
+                img5.clearAnimation();
+                img6.clearAnimation();
+                img7.clearAnimation();
+                img8.clearAnimation();
+                img9.clearAnimation();
+                img10.clearAnimation();
+                img11.clearAnimation();
+                img12.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img16.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
 
                 try {
                     mMediaPlayer = MediaPlayer.create(getApplicationContext(), R.raw.click);
@@ -2163,10 +2333,25 @@ public class Menu extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 img16.startAnimation(blink);
-                img1.clearAnimation(); img2.clearAnimation(); img3.clearAnimation(); img4.clearAnimation();
-                img5.clearAnimation(); img6.clearAnimation(); img7.clearAnimation(); img8.clearAnimation();
-                img9.clearAnimation(); img10.clearAnimation(); img11.clearAnimation(); img12.clearAnimation();
-                img13.clearAnimation(); img14.clearAnimation(); img15.clearAnimation();
+                img1.clearAnimation();
+                img2.clearAnimation();
+                img3.clearAnimation();
+                img4.clearAnimation();
+                img5.clearAnimation();
+                img6.clearAnimation();
+                img7.clearAnimation();
+                img8.clearAnimation();
+                img9.clearAnimation();
+                img10.clearAnimation();
+                img11.clearAnimation();
+                img12.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
 
                 try {
                     mMediaPlayer = MediaPlayer.create(getApplicationContext(), R.raw.click);
@@ -2196,10 +2381,25 @@ public class Menu extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 img17.startAnimation(blink);
-                img1.clearAnimation(); img2.clearAnimation(); img3.clearAnimation(); img4.clearAnimation();
-                img5.clearAnimation(); img6.clearAnimation(); img7.clearAnimation(); img8.clearAnimation();
-                img9.clearAnimation(); img10.clearAnimation(); img11.clearAnimation(); img12.clearAnimation();
-                img13.clearAnimation(); img14.clearAnimation(); img15.clearAnimation(); img16.clearAnimation();
+                img1.clearAnimation();
+                img2.clearAnimation();
+                img3.clearAnimation();
+                img4.clearAnimation();
+                img5.clearAnimation();
+                img6.clearAnimation();
+                img7.clearAnimation();
+                img8.clearAnimation();
+                img9.clearAnimation();
+                img10.clearAnimation();
+                img11.clearAnimation();
+                img12.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
 
                 try {
                     mMediaPlayer = MediaPlayer.create(getApplicationContext(), R.raw.click);
@@ -2219,7 +2419,7 @@ public class Menu extends AppCompatActivity {
                     img17.setImageResource(R.drawable.outofstock);
                     img17.setEnabled(false);
                 } else {
-                    img17.setImageResource(R.drawable.nonvegsoup);
+                    img17.setImageResource(R.drawable.icmenu1);
                     img17.setEnabled(true);
                 }
             }
@@ -2229,11 +2429,25 @@ public class Menu extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 img18.startAnimation(blink);
-                img1.clearAnimation(); img2.clearAnimation(); img3.clearAnimation(); img4.clearAnimation();
-                img5.clearAnimation(); img6.clearAnimation(); img7.clearAnimation(); img8.clearAnimation();
-                img9.clearAnimation(); img10.clearAnimation(); img11.clearAnimation(); img12.clearAnimation();
-                img13.clearAnimation(); img14.clearAnimation(); img15.clearAnimation(); img16.clearAnimation();
+                img1.clearAnimation();
+                img2.clearAnimation();
+                img3.clearAnimation();
+                img4.clearAnimation();
+                img5.clearAnimation();
+                img6.clearAnimation();
+                img7.clearAnimation();
+                img8.clearAnimation();
+                img9.clearAnimation();
+                img10.clearAnimation();
+                img11.clearAnimation();
+                img12.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
                 img17.clearAnimation();
+                img19.clearAnimation();
+                img20.clearAnimation();
 
                 try {
                     mMediaPlayer = MediaPlayer.create(getApplicationContext(), R.raw.click);
@@ -2253,7 +2467,7 @@ public class Menu extends AppCompatActivity {
                     img18.setImageResource(R.drawable.outofstock);
                     img18.setEnabled(false);
                 } else {
-                    img18.setImageResource(R.drawable.nonvegsoup);
+                    img18.setImageResource(R.drawable.icmenu1);
                     img18.setEnabled(true);
                 }
             }
@@ -2263,12 +2477,25 @@ public class Menu extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 img19.startAnimation(blink);
-                img1.clearAnimation(); img2.clearAnimation(); img3.clearAnimation(); img4.clearAnimation();
-                img5.clearAnimation(); img6.clearAnimation(); img7.clearAnimation(); img8.clearAnimation();
-                img9.clearAnimation(); img10.clearAnimation(); img11.clearAnimation(); img12.clearAnimation();
-                img13.clearAnimation(); img14.clearAnimation(); img15.clearAnimation(); img16.clearAnimation();
-                img17.clearAnimation(); img18.clearAnimation();
-
+                img1.clearAnimation();
+                img2.clearAnimation();
+                img3.clearAnimation();
+                img4.clearAnimation();
+                img5.clearAnimation();
+                img6.clearAnimation();
+                img7.clearAnimation();
+                img8.clearAnimation();
+                img9.clearAnimation();
+                img10.clearAnimation();
+                img11.clearAnimation();
+                img12.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img20.clearAnimation();
                 try {
                     mMediaPlayer = MediaPlayer.create(getApplicationContext(), R.raw.click);
                     mMediaPlayer.start();
@@ -2287,7 +2514,7 @@ public class Menu extends AppCompatActivity {
                     img19.setImageResource(R.drawable.outofstock);
                     img19.setEnabled(false);
                 } else {
-                    img19.setImageResource(R.drawable.nonvegsoup);
+                    img19.setImageResource(R.drawable.icmenu1);
                     img19.setEnabled(true);
                 }
             }
@@ -2297,11 +2524,25 @@ public class Menu extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 img20.startAnimation(blink);
-                img1.clearAnimation(); img2.clearAnimation(); img3.clearAnimation(); img4.clearAnimation();
-                img5.clearAnimation(); img6.clearAnimation(); img7.clearAnimation(); img8.clearAnimation();
-                img9.clearAnimation(); img10.clearAnimation(); img11.clearAnimation(); img12.clearAnimation();
-                img13.clearAnimation(); img14.clearAnimation(); img15.clearAnimation(); img16.clearAnimation();
-                img17.clearAnimation(); img18.clearAnimation(); img19.clearAnimation();
+                img1.clearAnimation();
+                img2.clearAnimation();
+                img3.clearAnimation();
+                img4.clearAnimation();
+                img5.clearAnimation();
+                img6.clearAnimation();
+                img7.clearAnimation();
+                img8.clearAnimation();
+                img9.clearAnimation();
+                img10.clearAnimation();
+                img11.clearAnimation();
+                img12.clearAnimation();
+                img13.clearAnimation();
+                img14.clearAnimation();
+                img15.clearAnimation();
+                img16.clearAnimation();
+                img17.clearAnimation();
+                img18.clearAnimation();
+                img19.clearAnimation();
 
                 try {
                     mMediaPlayer = MediaPlayer.create(getApplicationContext(), R.raw.click);
@@ -2321,7 +2562,7 @@ public class Menu extends AppCompatActivity {
                     img20.setImageResource(R.drawable.outofstock);
                     img20.setEnabled(false);
                 } else {
-                    img20.setImageResource(R.drawable.nonvegsoup);
+                    img20.setImageResource(R.drawable.icmenu1);
                     img20.setEnabled(true);
                 }
             }
@@ -2486,17 +2727,17 @@ public class Menu extends AppCompatActivity {
                     // Handle exception
                 }
 
-                if (count2 > 0) {
-                    count2--;
-                    dish2display(count2);
-                    hasordecodelist.put("2", count2);
+                if (count3 > 0) {
+                    count3--;
+                    dish3display(count3);
+                    hasordecodelist.put("3", count3);
                 }
 
                 // Update stock status dynamically
-                if (dishstock2new - count2 > 0) {
-                    img2.setImageResource(R.drawable.icmenu3);
-                    img2.setEnabled(true);
-                    linear2.setVisibility(View.VISIBLE);
+                if (dishstock3new - count3 > 0) {
+                    img3.setImageResource(R.drawable.icmenu3);
+                    img3.setEnabled(true);
+                    linear3.setVisibility(View.VISIBLE);
                 }
             }
         });
@@ -3343,6 +3584,10 @@ public class Menu extends AppCompatActivity {
                             menu_total.getText().toString().equals("add")) {
                         showCustomDialog();
                     } else {
+                        SharedPreferences s1 = getSharedPreferences("BillData", MODE_PRIVATE);
+                        SharedPreferences.Editor editor = s1.edit();
+                        editor.putString("totalAmount", menu_total.getText().toString());
+
                         Intent i = new Intent(getApplicationContext(), TerminalActivity.class);
                         JSONObject menuDetailsJson = new JSONObject();
 
@@ -3569,6 +3814,10 @@ public class Menu extends AppCompatActivity {
                             menu_total.getText().toString().equals("add")) {
                         showCustomDialog();
                     } else {
+                        SharedPreferences s1 = getSharedPreferences("BillData", MODE_PRIVATE);
+                        SharedPreferences.Editor editor = s1.edit();
+                        editor.putString("totalAmount", menu_total.getText().toString());
+
                         // Handle Wi-Fi and Ethernet connections
                         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
                             manageNetworkConnections(false);

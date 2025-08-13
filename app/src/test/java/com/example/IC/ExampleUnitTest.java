@@ -1,4 +1,4 @@
-package com.example.MD;
+package com.example.IC;
 
 /**
  * Example local unit test, which will execute on the development machine (host).

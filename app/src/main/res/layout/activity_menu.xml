@@ -4,24 +4,9 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/spmenubg1">
+    android:background="@drawable/icbgnew">
 
 
-    <TextView
-        android:id="@+id/textView"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_alignParentStart="true"
-        android:layout_alignParentLeft="true"
-        android:layout_centerVertical="true"
-        android:layout_marginStart="173dp"
-        android:layout_marginLeft="173dp"
-        android:layout_marginTop="50dp"
-        android:fontFamily="@font/amaranth"
-        android:padding="10dp"
-        android:text="Please Select Menu"
-        android:textColor="@color/black"
-        android:textSize="50sp" />
 
     <TextView
         android:id="@+id/menu_home"
@@ -42,631 +27,611 @@
 
     <ImageView
         android:id="@+id/company_logo"
-        android:layout_width="273dp"
+        android:layout_width="240dp"
         android:layout_height="165dp"
         android:layout_alignParentRight="true"
         android:layout_marginTop="-10dp"
-        android:layout_marginRight="-0dp"
-        app:srcCompat="@drawable/mglogo" />
-
-
+        android:layout_marginRight="30dp"
+        app:srcCompat="@drawable/snowballlogo" />
 
     <ScrollView
-        android:id="@+id/startVerticalScrollView"
         android:layout_width="match_parent"
-        android:layout_marginTop="200dp"
         android:layout_height="wrap_content"
+        android:layout_marginTop="125dp"
+        android:layout_marginBottom="150dp"
         android:fillViewport="true">
 
         <LinearLayout
-            android:id="@+id/main"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginBottom="150dp"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <!-- First Row -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <LinearLayout
+                    android:id="@+id/linear1"
+                    android:layout_width="360dp"
+                    android:layout_height="425dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+
+                    <TextView
+                        android:id="@+id/menu1_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/cantora_one"
+                        android:gravity="center"
+                        android:text="Veg Soup"
+                        android:textColor="@color/white"
+                        android:textSize="45sp" />
+
+                    <ImageView
+                        android:id="@+id/dish1_img"
+                        android:layout_width="300dp"
+                        android:layout_height="280dp"
+                        app:srcCompat="@drawable/icmenu1" />
+
+                    <TextView
+                        android:id="@+id/menu1_rate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/cantora_one"
+                        android:gravity="center"
+                        android:text="Rs  50"
+                        android:textColor="@color/white"
+                        android:textSize="30sp" />
+
+                    <LinearLayout
+                        android:id="@+id/hori_linear1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp">
+
+                        <Button
+                            android:id="@+id/dish1_miunsbtn"
+                            android:layout_width="50dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/arcleft"
+                            android:fontFamily="@font/bell_mt"
+                            android:gravity="center|center_vertical"
+                            android:text="-"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/dish1_quant"
+                            android:layout_width="70dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/quantc"
+                            android:fontFamily="@font/averia_serif_libre_bold_italic"
+                            android:gravity="center|center_vertical"
+                            android:text="0"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+
+                        <Button
+                            android:id="@+id/dish1_addbtn"
+                            android:layout_width="50dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/arc"
+                            android:fontFamily="@font/amaranth"
+                            android:gravity="center|center_vertical"
+                            android:text="+"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linear2"
+                    android:layout_width="360dp"
+                    android:layout_height="425dp"
+
+                    android:gravity="center"
+                    android:orientation="vertical">
+                    <TextView
+                        android:id="@+id/dish2_status"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="TextView"
+                        android:visibility="gone" />
+
+                    <TextView
+                        android:id="@+id/menu2_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/cantora_one"
+                        android:gravity="center"
+                        android:text="Non-Veg Soup"
+                        android:textColor="@color/white"
+                        android:textSize="45sp" />
+
+                    <ImageView
+                        android:id="@+id/dish2_img"
+                        android:layout_width="300dp"
+                        android:layout_height="280dp"
+                        app:srcCompat="@drawable/icmenu2" />
+
+                    <TextView
+                        android:id="@+id/menu2_rate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/cantora_one"
+                        android:gravity="center"
+                        android:text="Rs  50"
+                        android:textColor="@color/white"
+                        android:textSize="30sp" />
+
+                    <LinearLayout
+                        android:id="@+id/hori_linear2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp">
+
+                        <Button
+                            android:id="@+id/dish2_miunsbtn"
+                            android:layout_width="50dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/arcleft"
+                            android:fontFamily="@font/bell_mt"
+                            android:gravity="center|center_vertical"
+
+                            android:text="-"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/dish2_quant"
+                            android:layout_width="70dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/quantc"
+                            android:fontFamily="@font/averia_serif_libre_bold_italic"
+                            android:gravity="center|center_vertical"
+                            android:text="0"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+
+                        <Button
+                            android:id="@+id/dish2_addbtn"
+                            android:layout_width="50dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/arc"
+                            android:fontFamily="@font/amaranth"
+                            android:gravity="center|center_vertical"
+                            android:text="+"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <!-- Menu 3 -->
+                <LinearLayout
+                    android:id="@+id/linear3"
+                    android:layout_width="360dp"
+                    android:layout_height="425dp"
+                    android:layout_margin="15dp"
+
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/menu3_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/cantora_one"
+                        android:gravity="center"
+                        android:text="Veg Soup"
+                        android:textColor="@color/white"
+                        android:textSize="45sp" />
+
+                    <ImageView
+                        android:id="@+id/dish3_img"
+                        android:layout_width="300dp"
+                        android:layout_height="280dp"
+                        app:srcCompat="@drawable/icmenu3" />
+
+                    <TextView
+                        android:id="@+id/menu3_rate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/cantora_one"
+                        android:gravity="center"
+                        android:text="Rs 50"
+                        android:textColor="@color/white"
+                        android:textSize="30sp" />
+
+                    <LinearLayout
+                        android:id="@+id/hori_linear3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:orientation="horizontal">
+
+                        <Button
+                            android:id="@+id/dish3_miunsbtn"
+                            android:layout_width="50dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/arcleft"
+                            android:fontFamily="@font/bell_mt"
+                            android:gravity="center|center_vertical"
+                            android:text="-"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/dish3_quant"
+                            android:layout_width="70dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/quantc"
+                            android:fontFamily="@font/averia_serif_libre_bold_italic"
+                            android:gravity="center|center_vertical"
+                            android:text="0"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+
+                        <Button
+                            android:id="@+id/dish3_addbtn"
+                            android:layout_width="50dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/arc"
+                            android:fontFamily="@font/amaranth"
+                            android:gravity="center|center_vertical"
+                            android:text="+"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Menu 4 -->
+                <LinearLayout
+                    android:id="@+id/linear4"
+                    android:layout_width="360dp"
+                    android:layout_height="425dp"
+                    android:layout_margin="20dp"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/menu4_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/cantora_one"
+                        android:gravity="center"
+                        android:text="Non-Veg Soup"
+                        android:textColor="@color/white"
+                        android:textSize="45sp" />
+
+                    <ImageView
+                        android:id="@+id/dish4_img"
+                        android:layout_width="300dp"
+                        android:layout_height="280dp"
+                        app:srcCompat="@drawable/icmenu4" />
+
+                    <TextView
+                        android:id="@+id/menu4_rate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/cantora_one"
+                        android:gravity="center"
+                        android:text="Rs 50"
+                        android:textColor="@color/white"
+                        android:textSize="30sp" />
+
+
+                    <LinearLayout
+                        android:id="@+id/hori_linear4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp">
+
+                        <Button
+                            android:id="@+id/dish4_miunsbtn"
+                            android:layout_width="50dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/arcleft"
+                            android:fontFamily="@font/bell_mt"
+                            android:gravity="center|center_vertical"
+                            android:text="-"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/dish4_quant"
+                            android:layout_width="70dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/quantc"
+                            android:fontFamily="@font/averia_serif_libre_bold_italic"
+                            android:gravity="center|center_vertical"
+                            android:text="0"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+
+                        <Button
+                            android:id="@+id/dish4_addbtn"
+                            android:layout_width="50dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/arc"
+                            android:fontFamily="@font/amaranth"
+                            android:gravity="center|center_vertical"
+                            android:text="+"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <!-- Menu 5 -->
+                <LinearLayout
+                    android:id="@+id/linear5"
+                    android:layout_width="360dp"
+                    android:layout_height="425dp"
+                    android:layout_margin="15dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+                    <TextView
+                        android:id="@+id/menu5_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/cantora_one"
+                        android:gravity="center"
+                        android:text="Veg Soup"
+                        android:textColor="@color/white"
+                        android:textSize="45sp" />
+
+                    <ImageView
+                        android:id="@+id/dish5_img"
+                        android:layout_width="300dp"
+                        android:layout_height="280dp"
+                        app:srcCompat="@drawable/icmenu5" />
+
+                    <TextView
+                        android:id="@+id/menu5_rate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/cantora_one"
+                        android:gravity="center"
+                        android:text="Rs 50"
+                        android:textColor="@color/white"
+                        android:textSize="30sp" />
+
+
+                    <LinearLayout
+                        android:id="@+id/hori_linear5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp">
+
+                        <Button
+                            android:id="@+id/dish5_miunsbtn"
+                            android:layout_width="50dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/arcleft"
+                            android:fontFamily="@font/bell_mt"
+                            android:gravity="center|center_vertical"
+                            android:text="-"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/dish5_quant"
+                            android:layout_width="70dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/quantc"
+                            android:fontFamily="@font/averia_serif_libre_bold_italic"
+                            android:gravity="center|center_vertical"
+                            android:text="0"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+
+                        <Button
+                            android:id="@+id/dish5_addbtn"
+                            android:layout_width="50dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/arc"
+                            android:fontFamily="@font/amaranth"
+                            android:gravity="center|center_vertical"
+                            android:text="+"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Menu 6 -->
+                <LinearLayout
+                    android:id="@+id/linear6"
+                    android:layout_width="370dp"
+                    android:layout_height="425dp"
+                    android:layout_margin="15dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/menu6_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/cantora_one"
+                        android:gravity="center"
+                        android:text="Fries"
+                        android:textColor="@color/white"
+                        android:textSize="45sp" />
+
+                    <ImageView
+                        android:id="@+id/dish6_img"
+                        android:layout_width="300dp"
+                        android:layout_height="280dp"
+                        app:srcCompat="@drawable/icmenu6" />
+
+                    <TextView
+                        android:id="@+id/menu6_rate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/cantora_one"
+                        android:gravity="center"
+                        android:text="Rs 50"
+                        android:textColor="@color/white"
+                        android:textSize="30sp" />
+
+
+                    <LinearLayout
+                        android:id="@+id/hori_linear6"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp">
+
+                        <Button
+                            android:id="@+id/dish6_miunsbtn"
+                            android:layout_width="50dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/arcleft"
+                            android:fontFamily="@font/bell_mt"
+                            android:gravity="center|center_vertical"
+                            android:text="-"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/dish6_quant"
+                            android:layout_width="70dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/quantc"
+                            android:fontFamily="@font/averia_serif_libre_bold_italic"
+                            android:gravity="center|center_vertical"
+                            android:text="0"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+
+                        <Button
+                            android:id="@+id/dish6_addbtn"
+                            android:layout_width="50dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:layout_marginLeft="10dp"
+                            android:background="@drawable/arc"
+                            android:fontFamily="@font/amaranth"
+                            android:gravity="center|center_vertical"
+                            android:text="+"
+                            android:textColor="#2D2F31"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        <LinearLayout
             android:layout_width="wrap_content"
-            android:layout_height="390dp"
-            android:layout_centerInParent="true"
-            android:layout_marginTop="15dp">
-
-            <LinearLayout
-                android:id="@+id/linear1"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
-                android:gravity="center"
-                android:orientation="vertical">
-
-
-                <TextView
-                    android:id="@+id/menu1_name"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center"
-                    android:fontFamily="@font/cantora_one"
-                    android:gravity="center"
-                    android:text="Veg Soup"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
-
-                <ImageView
-                    android:id="@+id/dish1_img"
-                    android:layout_width="180dp"
-                    android:layout_height="180dp"
-                    app:srcCompat="@drawable/vegsoup" />
-
-
-                <TextView
-                    android:id="@+id/menu1_rate"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:fontFamily="@font/cantora_one"
-                    android:gravity="center"
-                    android:text="Rs  50"
-                    android:textColor="@color/white"
-                    android:textSize="30sp" />
-
-
-                <LinearLayout
-                    android:id="@+id/hori_linear1"
-                    android:layout_width="wrap_content"
-                    android:layout_height="40dp"
-                    android:layout_gravity="center"
-                    android:layout_marginTop="10dp"
-                    android:layout_marginBottom="10dp">
-
-                    <Button
-                        android:id="@+id/dish1_miunsbtn"
-                        android:layout_width="50dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginStart="10dp"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/arcleft"
-                        android:fontFamily="@font/bell_mt"
-                        android:gravity="center|center_vertical"
-                        android:text="-"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:id="@+id/dish1_quant"
-                        android:layout_width="70dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/quantc"
-                        android:fontFamily="@font/averia_serif_libre_bold_italic"
-                        android:gravity="center|center_vertical"
-                        android:text="0"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                    <Button
-                        android:id="@+id/dish1_addbtn"
-                        android:layout_width="50dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/arc"
-                        android:fontFamily="@font/amaranth"
-                        android:gravity="center|center_vertical"
-                        android:text="+"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                </LinearLayout>
-
-            </LinearLayout>
-
-            <LinearLayout
-                android:id="@+id/linear2"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
-                android:gravity="center"
-                android:orientation="vertical">
-
-                <TextView
-                    android:id="@+id/dish2_status"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="TextView"
-                    android:visibility="gone" />
-
-                <TextView
-                    android:id="@+id/menu2_name"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center"
-                    android:fontFamily="@font/cantora_one"
-                    android:gravity="center"
-                    android:text="Non-Veg Soup"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
-
-                <ImageView
-                    android:id="@+id/dish2_img"
-                    android:layout_width="180dp"
-                    android:layout_height="180dp"
-                    app:srcCompat="@drawable/nonvegsoup" />
-
-
-
-                <TextView
-                    android:id="@+id/menu2_rate"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:fontFamily="@font/cantora_one"
-                    android:gravity="center"
-                    android:text="Rs  50"
-                    android:textColor="@color/white"
-                    android:textSize="30sp" />
-
-                <LinearLayout
-                    android:id="@+id/hori_linear2"
-                    android:layout_width="wrap_content"
-                    android:layout_height="40dp"
-                    android:layout_gravity="center"
-                    android:layout_marginTop="10dp"
-                    android:layout_marginBottom="10dp">
-
-                    <Button
-                        android:id="@+id/dish2_miunsbtn"
-                        android:layout_width="50dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginStart="10dp"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/arcleft"
-                        android:fontFamily="@font/bell_mt"
-                        android:gravity="center|center_vertical"
-                        android:text="-"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:id="@+id/dish2_quant"
-                        android:layout_width="70dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/quantc"
-                        android:fontFamily="@font/averia_serif_libre_bold_italic"
-                        android:gravity="center|center_vertical"
-                        android:text="0"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                    <Button
-                        android:id="@+id/dish2_addbtn"
-                        android:layout_width="50dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/arc"
-                        android:fontFamily="@font/amaranth"
-                        android:gravity="center|center_vertical"
-                        android:text="+"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                </LinearLayout>
-
-            </LinearLayout>
-
-
-            <LinearLayout
-                android:id="@+id/linear3"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
-                android:gravity="center"
-                android:orientation="vertical">
-
-
-                <TextView
-                    android:id="@+id/menu3_name"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center"
-                    android:fontFamily="@font/cantora_one"
-                    android:gravity="center"
-                    android:text="Veg Soup"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
-
-                <ImageView
-                    android:id="@+id/dish3_img"
-                    android:layout_width="180dp"
-                    android:layout_height="180dp"
-                    app:srcCompat="@drawable/vegsoup" />
-
-
-
-                <TextView
-                    android:id="@+id/menu3_rate"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:fontFamily="@font/cantora_one"
-                    android:gravity="center"
-                    android:text="Rs  50"
-                    android:textColor="@color/white"
-                    android:textSize="30sp" />
-
-                <LinearLayout
-                    android:id="@+id/hori_linear3"
-                    android:layout_width="wrap_content"
-                    android:layout_height="40dp"
-                    android:layout_gravity="center"
-                    android:layout_marginTop="10dp"
-                    android:layout_marginBottom="10dp">
-
-                    <Button
-                        android:id="@+id/dish3_miunsbtn"
-                        android:layout_width="50dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginStart="10dp"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/arcleft"
-                        android:fontFamily="@font/bell_mt"
-                        android:gravity="center|center_vertical"
-                        android:text="-"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:id="@+id/dish3_quant"
-                        android:layout_width="70dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/quantc"
-                        android:fontFamily="@font/averia_serif_libre_bold_italic"
-                        android:gravity="center|center_vertical"
-                        android:text="0"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                    <Button
-                        android:id="@+id/dish3_addbtn"
-                        android:layout_width="50dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/arc"
-                        android:fontFamily="@font/amaranth"
-                        android:gravity="center|center_vertical"
-                        android:text="+"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                </LinearLayout>
-
-            </LinearLayout>
-
-            <LinearLayout
-                android:id="@+id/linear4"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
-                android:gravity="center"
-                android:orientation="vertical">
-
-                <TextView
-                    android:id="@+id/dish4_status"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="TextView"
-                    android:visibility="gone" />
-
-                <TextView
-                    android:id="@+id/menu4_name"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center"
-                    android:fontFamily="@font/cantora_one"
-                    android:gravity="center"
-                    android:text="Non-Veg Soup"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
-
-                <ImageView
-                    android:id="@+id/dish4_img"
-                    android:layout_width="180dp"
-                    android:layout_height="180dp"
-                    app:srcCompat="@drawable/nonvegsoup" />
-
-                <TextView
-                    android:id="@+id/menu4_rate"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:fontFamily="@font/cantora_one"
-                    android:gravity="center"
-                    android:text="Rs  50"
-                    android:textColor="@color/white"
-                    android:textSize="30sp" />
-
-                <LinearLayout
-                    android:id="@+id/hori_linear4"
-                    android:layout_width="wrap_content"
-                    android:layout_height="40dp"
-                    android:layout_gravity="center"
-                    android:layout_marginTop="10dp"
-                    android:layout_marginBottom="10dp">
-
-                    <Button
-                        android:id="@+id/dish4_miunsbtn"
-                        android:layout_width="59dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginStart="10dp"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/arcleft"
-                        android:fontFamily="@font/bell_mt"
-                        android:gravity="center|center_vertical"
-                        android:text="-"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:id="@+id/dish4_quant"
-                        android:layout_width="70dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/quantc"
-                        android:fontFamily="@font/averia_serif_libre_bold_italic"
-                        android:gravity="center|center_vertical"
-                        android:text="0"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                    <Button
-                        android:id="@+id/dish4_addbtn"
-                        android:layout_width="50dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/arc"
-                        android:fontFamily="@font/amaranth"
-                        android:gravity="center|center_vertical"
-                        android:text="+"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                </LinearLayout>
-
-            </LinearLayout>
-
-            <LinearLayout
-                android:id="@+id/linear5"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
-                android:gravity="center"
-                android:orientation="vertical">
-
-
-                <TextView
-                    android:id="@+id/menu5_name"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center"
-                    android:fontFamily="@font/cantora_one"
-                    android:gravity="center"
-                    android:text="Veg Soup"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
-
-                <ImageView
-                    android:id="@+id/dish5_img"
-                    android:layout_width="180dp"
-                    android:layout_height="180dp"
-                    app:srcCompat="@drawable/vegsoup" />
-
-
-                <TextView
-                    android:id="@+id/menu5_rate"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:fontFamily="@font/cantora_one"
-                    android:gravity="center"
-                    android:text="Rs  50"
-                    android:textColor="@color/white"
-                    android:textSize="30sp" />
-
-                <LinearLayout
-                    android:id="@+id/hori_linear5"
-                    android:layout_width="wrap_content"
-                    android:layout_height="40dp"
-                    android:layout_gravity="center"
-                    android:layout_marginTop="10dp"
-                    android:layout_marginBottom="10dp">
-
-                    <Button
-                        android:id="@+id/dish5_miunsbtn"
-                        android:layout_width="50dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginStart="10dp"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/arcleft"
-                        android:fontFamily="@font/bell_mt"
-                        android:gravity="center|center_vertical"
-                        android:text="-"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:id="@+id/dish5_quant"
-                        android:layout_width="70dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/quantc"
-                        android:fontFamily="@font/averia_serif_libre_bold_italic"
-                        android:gravity="center|center_vertical"
-                        android:text="0"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                    <Button
-                        android:id="@+id/dish5_addbtn"
-                        android:layout_width="50dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/arc"
-                        android:fontFamily="@font/amaranth"
-                        android:gravity="center|center_vertical"
-                        android:text="+"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                </LinearLayout>
-
-            </LinearLayout>
-
-            <LinearLayout
-                android:id="@+id/linear6"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
-                android:gravity="center"
-                android:orientation="vertical">
-
-
-
-                <TextView
-                    android:id="@+id/menu6_name"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center"
-                    android:fontFamily="@font/cantora_one"
-                    android:gravity="center"
-                    android:text="Fries"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
-
-
-                <ImageView
-                    android:id="@+id/dish6_img"
-                    android:layout_width="170dp"
-                    android:layout_height="170dp"
-                    app:srcCompat="@drawable/water_bottle_menubg" />
-
-                <TextView
-                    android:id="@+id/menu6_rate"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:fontFamily="@font/cantora_one"
-                    android:gravity="center"
-                    android:text="Rs  50"
-                    android:textColor="@color/white"
-                    android:textSize="30sp" />
-
-                <LinearLayout
-                    android:id="@+id/hori_linear6"
-                    android:layout_width="wrap_content"
-                    android:layout_height="40dp"
-                    android:layout_gravity="center"
-                    android:layout_marginTop="10dp"
-                    android:layout_marginBottom="10dp">
-
-                    <Button
-                        android:id="@+id/dish6_miunsbtn"
-                        android:layout_width="59dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginStart="10dp"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/arcleft"
-                        android:fontFamily="@font/bell_mt"
-                        android:gravity="center|center_vertical"
-                        android:text="-"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:id="@+id/dish6_quant"
-                        android:layout_width="70dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/quantc"
-                        android:fontFamily="@font/averia_serif_libre_bold_italic"
-                        android:gravity="center|center_vertical"
-                        android:text="0"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                    <Button
-                        android:id="@+id/dish6_addbtn"
-                        android:layout_width="50dp"
-                        android:layout_height="match_parent"
-                        android:layout_gravity="center"
-                        android:layout_marginLeft="10dp"
-                        android:background="@drawable/arc"
-                        android:fontFamily="@font/amaranth"
-                        android:gravity="center|center_vertical"
-                        android:text="+"
-                        android:textColor="#2D2F31"
-                        android:textSize="30sp"
-                        android:textStyle="bold" />
-
-                </LinearLayout>
-
-            </LinearLayout>
-            <LinearLayout
-                android:id="@+id/linear7"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
-                android:gravity="center"
-                android:orientation="vertical">
-
-                <TextView
-                    android:id="@+id/dish7_status"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="TextView"
-                    android:visibility="gone" />
-
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+        <LinearLayout
+            android:id="@+id/linear7"
+            android:layout_width="370dp"
+            android:layout_height="425dp"
+            android:layout_margin="15dp"
+            android:gravity="center"
+            android:orientation="vertical">
                 <TextView
                     android:id="@+id/menu7_name"
                     android:layout_width="match_parent"
@@ -674,17 +639,15 @@
                     android:layout_gravity="center"
                     android:fontFamily="@font/cantora_one"
                     android:gravity="center"
-                    android:text="Fries"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
+                    android:text="Dish 7"
+                    android:textColor="@color/white"
+                    android:textSize="45sp" />
 
                 <ImageView
                     android:id="@+id/dish7_img"
-                    android:layout_width="170dp"
-                    android:layout_height="170dp"
-                    app:srcCompat="@drawable/water_bottle_menubg" />
-
-
+                    android:layout_width="380dp"
+                    android:layout_height="280dp"
+                    app:srcCompat="@drawable/icmenu7" />
 
                 <TextView
                     android:id="@+id/menu7_rate"
@@ -706,7 +669,7 @@
 
                     <Button
                         android:id="@+id/dish7_miunsbtn"
-                        android:layout_width="59dp"
+                        android:layout_width="50dp"
                         android:layout_height="match_parent"
                         android:layout_gravity="center"
                         android:layout_marginStart="10dp"
@@ -753,21 +716,11 @@
 
             <LinearLayout
                 android:id="@+id/linear8"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
+                android:layout_width="360dp"
+                android:layout_height="425dp"
+                android:layout_margin="15dp"
                 android:gravity="center"
                 android:orientation="vertical">
-
-                <TextView
-                    android:id="@+id/dish8_status"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="TextView"
-                    android:visibility="gone" />
 
                 <TextView
                     android:id="@+id/menu8_name"
@@ -776,17 +729,15 @@
                     android:layout_gravity="center"
                     android:fontFamily="@font/cantora_one"
                     android:gravity="center"
-                    android:text="Fries"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
+                    android:text="Dish 8"
+                    android:textColor="@color/white"
+                    android:textSize="45sp" />
 
                 <ImageView
                     android:id="@+id/dish8_img"
-                    android:layout_width="170dp"
-                    android:layout_height="170dp"
-                    app:srcCompat="@drawable/water_bottle_menubg" />
-
-
+                    android:layout_width="300dp"
+                    android:layout_height="280dp"
+                    app:srcCompat="@drawable/icmenu8" />
 
                 <TextView
                     android:id="@+id/menu8_rate"
@@ -808,7 +759,7 @@
 
                     <Button
                         android:id="@+id/dish8_miunsbtn"
-                        android:layout_width="59dp"
+                        android:layout_width="50dp"
                         android:layout_height="match_parent"
                         android:layout_gravity="center"
                         android:layout_marginStart="10dp"
@@ -851,15 +802,18 @@
 
                 </LinearLayout>
             </LinearLayout>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
 
             <LinearLayout
                 android:id="@+id/linear9"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
+                android:layout_width="360dp"
+                android:layout_height="425dp"
+                android:layout_margin="15dp"
                 android:gravity="center"
                 android:orientation="vertical">
 
@@ -877,17 +831,15 @@
                     android:layout_gravity="center"
                     android:fontFamily="@font/cantora_one"
                     android:gravity="center"
-                    android:text="Fries"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
+                    android:text="Dish 9"
+                    android:textColor="@color/white"
+                    android:textSize="45sp" />
 
                 <ImageView
                     android:id="@+id/dish9_img"
-                    android:layout_width="170dp"
-                    android:layout_height="170dp"
-                    app:srcCompat="@drawable/water_bottle_menubg" />
-
-
+                    android:layout_width="300dp"
+                    android:layout_height="280dp"
+                    app:srcCompat="@drawable/icmenu9"/>
 
                 <TextView
                     android:id="@+id/menu9_rate"
@@ -895,7 +847,7 @@
                     android:layout_height="wrap_content"
                     android:fontFamily="@font/cantora_one"
                     android:gravity="center"
-                    android:text="Rs  50"
+                    android:text="Rs 50"
                     android:textColor="@color/white"
                     android:textSize="30sp" />
 
@@ -955,12 +907,9 @@
 
             <LinearLayout
                 android:id="@+id/linear10"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
+                android:layout_width="360dp"
+                android:layout_height="425dp"
+                android:layout_margin="15dp"
                 android:gravity="center"
                 android:orientation="vertical">
 
@@ -978,17 +927,15 @@
                     android:layout_gravity="center"
                     android:fontFamily="@font/cantora_one"
                     android:gravity="center"
-                    android:text="Fries"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
+                    android:text="Dish 10"
+                    android:textColor="@color/white"
+                    android:textSize="45sp" />
 
                 <ImageView
                     android:id="@+id/dish10_img"
-                    android:layout_width="170dp"
-                    android:layout_height="170dp"
-                    app:srcCompat="@drawable/water_bottle_menubg" />
-
-
+                    android:layout_width="300dp"
+                    android:layout_height="280dp"
+                    app:srcCompat="@drawable/icmenu10" />
 
                 <TextView
                     android:id="@+id/menu10_rate"
@@ -996,7 +943,7 @@
                     android:layout_height="wrap_content"
                     android:fontFamily="@font/cantora_one"
                     android:gravity="center"
-                    android:text="Rs  50"
+                    android:text="Rs 50"
                     android:textColor="@color/white"
                     android:textSize="30sp" />
 
@@ -1054,14 +1001,17 @@
                 </LinearLayout>
             </LinearLayout>
 
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
             <LinearLayout
                 android:id="@+id/linear11"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
+                android:layout_width="360dp"
+                android:layout_height="425dp"
+                android:layout_margin="15dp"
                 android:gravity="center"
                 android:orientation="vertical">
 
@@ -1080,14 +1030,14 @@
                     android:fontFamily="@font/cantora_one"
                     android:gravity="center"
                     android:text="Fries"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
+                    android:textColor="@color/white"
+                    android:textSize="45sp" />
 
                 <ImageView
                     android:id="@+id/dish11_img"
-                    android:layout_width="170dp"
-                    android:layout_height="170dp"
-                    app:srcCompat="@drawable/water_bottle_menubg" />
+                    android:layout_width="300dp"
+                    android:layout_height="280dp"
+                    app:srcCompat="@drawable/icmenu11" />
 
 
 
@@ -1157,12 +1107,9 @@
 
             <LinearLayout
                 android:id="@+id/linear12"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
+                android:layout_width="360dp"
+                android:layout_height="425dp"
+                android:layout_margin="15dp"
                 android:gravity="center"
                 android:orientation="vertical">
 
@@ -1181,14 +1128,14 @@
                     android:fontFamily="@font/cantora_one"
                     android:gravity="center"
                     android:text="Fries"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
+                    android:textColor="@color/white"
+                    android:textSize="45sp" />
 
                 <ImageView
                     android:id="@+id/dish12_img"
-                    android:layout_width="170dp"
-                    android:layout_height="170dp"
-                    app:srcCompat="@drawable/water_bottle_menubg" />
+                    android:layout_width="300dp"
+                    android:layout_height="280dp"
+                    app:srcCompat="@drawable/icmenu12" />
 
 
 
@@ -1255,15 +1202,17 @@
 
                 </LinearLayout>
             </LinearLayout>
-
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
             <LinearLayout
                 android:id="@+id/linear13"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
+                android:layout_width="360dp"
+                android:layout_height="425dp"
+                android:layout_margin="15dp"
                 android:gravity="center"
                 android:orientation="vertical">
 
@@ -1282,14 +1231,14 @@
                     android:fontFamily="@font/cantora_one"
                     android:gravity="center"
                     android:text="Fries"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
+                    android:textColor="@color/white"
+                    android:textSize="45sp" />
 
                 <ImageView
                     android:id="@+id/dish13_img"
-                    android:layout_width="170dp"
-                    android:layout_height="170dp"
-                    app:srcCompat="@drawable/water_bottle_menubg" />
+                    android:layout_width="300dp"
+                    android:layout_height="280dp"
+                    app:srcCompat="@drawable/icmenu13" />
 
 
 
@@ -1359,12 +1308,10 @@
 
             <LinearLayout
                 android:id="@+id/linear14"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
+                android:layout_width="360dp"
+                android:layout_height="425dp"
+                android:layout_margin="15dp"
+
                 android:gravity="center"
                 android:orientation="vertical">
 
@@ -1383,14 +1330,14 @@
                     android:fontFamily="@font/cantora_one"
                     android:gravity="center"
                     android:text="Fries"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
+                    android:textColor="@color/white"
+                    android:textSize="45sp" />
 
                 <ImageView
                     android:id="@+id/dish14_img"
-                    android:layout_width="170dp"
-                    android:layout_height="170dp"
-                    app:srcCompat="@drawable/water_bottle_menubg" />
+                    android:layout_width="300dp"
+                    android:layout_height="280dp"
+                    app:srcCompat="@drawable/icmenu14" />
 
 
 
@@ -1457,15 +1404,18 @@
 
                 </LinearLayout>
             </LinearLayout>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
 
             <LinearLayout
                 android:id="@+id/linear15"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
+                android:layout_width="360dp"
+                android:layout_height="425dp"
+                android:layout_margin="15dp"
                 android:gravity="center"
                 android:orientation="vertical">
 
@@ -1484,14 +1434,14 @@
                     android:fontFamily="@font/cantora_one"
                     android:gravity="center"
                     android:text="Fries"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
+                    android:textColor="@color/white"
+                    android:textSize="45sp" />
 
                 <ImageView
                     android:id="@+id/dish15_img"
-                    android:layout_width="170dp"
-                    android:layout_height="170dp"
-                    app:srcCompat="@drawable/water_bottle_menubg" />
+                    android:layout_width="300dp"
+                    android:layout_height="280dp"
+                    app:srcCompat="@drawable/icmenu15" />
 
 
 
@@ -1560,12 +1510,9 @@
             </LinearLayout>
             <LinearLayout
                 android:id="@+id/linear16"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
+                android:layout_width="360dp"
+                android:layout_height="425dp"
+                android:layout_margin="15dp"
                 android:gravity="center"
                 android:orientation="vertical">
 
@@ -1584,14 +1531,14 @@
                     android:fontFamily="@font/cantora_one"
                     android:gravity="center"
                     android:text="Dish 16"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
+                    android:textColor="@color/white"
+                    android:textSize="45sp" />
 
                 <ImageView
                     android:id="@+id/dish16_img"
-                    android:layout_width="170dp"
-                    android:layout_height="170dp"
-                    app:srcCompat="@drawable/water_bottle_menubg" />
+                    android:layout_width="300dp"
+                    android:layout_height="280dp"
+                    app:srcCompat="@drawable/icmenu16" />
 
                 <TextView
                     android:id="@+id/menu16_rate"
@@ -1656,14 +1603,17 @@
 
                 </LinearLayout>
             </LinearLayout>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
             <LinearLayout
                 android:id="@+id/linear17"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
+                android:layout_width="360dp"
+                android:layout_height="425dp"
+                android:layout_margin="15dp"
                 android:gravity="center"
                 android:orientation="vertical">
 
@@ -1682,14 +1632,14 @@
                     android:fontFamily="@font/cantora_one"
                     android:gravity="center"
                     android:text="Dish 17"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
+                    android:textColor="@color/white"
+                    android:textSize="45sp" />
 
                 <ImageView
                     android:id="@+id/dish17_img"
-                    android:layout_width="170dp"
-                    android:layout_height="170dp"
-                    app:srcCompat="@drawable/water_bottle_menubg" />
+                    android:layout_width="300dp"
+                    android:layout_height="280dp"
+                    app:srcCompat="@drawable/icmenu1" />
 
                 <TextView
                     android:id="@+id/menu17_rate"
@@ -1757,12 +1707,9 @@
 
             <LinearLayout
                 android:id="@+id/linear18"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
+                android:layout_width="360dp"
+                android:layout_height="425dp"
+                android:layout_margin="15dp"
                 android:gravity="center"
                 android:orientation="vertical">
 
@@ -1781,14 +1728,14 @@
                     android:fontFamily="@font/cantora_one"
                     android:gravity="center"
                     android:text="Dish 17"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
+                    android:textColor="@color/white"
+                    android:textSize="45sp" />
 
                 <ImageView
                     android:id="@+id/dish18_img"
-                    android:layout_width="170dp"
-                    android:layout_height="170dp"
-                    app:srcCompat="@drawable/water_bottle_menubg" />
+                    android:layout_width="300dp"
+                    android:layout_height="280dp"
+                    app:srcCompat="@drawable/icmenu1" />
 
                 <TextView
                     android:id="@+id/menu18_rate"
@@ -1852,16 +1799,18 @@
                         android:textStyle="bold" />
 
                 </LinearLayout>
-
             </LinearLayout>
+            </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
             <LinearLayout
                 android:id="@+id/linear19"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
+                android:layout_width="360dp"
+                android:layout_height="425dp"
+                android:layout_margin="15dp"
                 android:gravity="center"
                 android:orientation="vertical">
 
@@ -1880,14 +1829,14 @@
                     android:fontFamily="@font/cantora_one"
                     android:gravity="center"
                     android:text="Dish 17"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
+                    android:textColor="@color/white"
+                    android:textSize="45sp" />
 
                 <ImageView
                     android:id="@+id/dish19_img"
-                    android:layout_width="170dp"
-                    android:layout_height="170dp"
-                    app:srcCompat="@drawable/water_bottle_menubg" />
+                    android:layout_width="300dp"
+                    android:layout_height="280dp"
+                    app:srcCompat="@drawable/icmenu1" />
 
                 <TextView
                     android:id="@+id/menu19_rate"
@@ -1955,12 +1904,9 @@
             </LinearLayout>
             <LinearLayout
                 android:id="@+id/linear20"
-                android:layout_width="230dp"
-                android:layout_height="370dp"
-                android:layout_gravity="center"
-                android:layout_marginLeft="30dp"
-                android:background="@drawable/oval"
-                android:backgroundTint="#484848"
+                android:layout_width="360dp"
+                android:layout_height="425dp"
+                android:layout_margin="15dp"
                 android:gravity="center"
                 android:orientation="vertical">
 
@@ -1979,14 +1925,14 @@
                     android:fontFamily="@font/cantora_one"
                     android:gravity="center"
                     android:text="Dish 17"
-                    android:textColor="#FCEA12"
-                    android:textSize="35sp" />
+                    android:textColor="@color/white"
+                    android:textSize="45sp" />
 
                 <ImageView
                     android:id="@+id/dish20_img"
-                    android:layout_width="170dp"
-                    android:layout_height="170dp"
-                    app:srcCompat="@drawable/water_bottle_menubg" />
+                    android:layout_width="300dp"
+                    android:layout_height="280dp"
+                    app:srcCompat="@drawable/icmenu1" />
 
                 <TextView
                     android:id="@+id/menu20_rate"
@@ -2051,21 +1997,9 @@
 
                 </LinearLayout>
             </LinearLayout>
-
-
-
-
-
-
-
-
-
-
-
-
+        </LinearLayout>
         </LinearLayout>
     </ScrollView>
-
 
     <LinearLayout
         android:id="@+id/confirmlinear"
@@ -2090,7 +2024,7 @@
                 android:fontFamily="sans-serif-medium"
                 android:gravity="center|end"
                 android:text="Total Rs : "
-                android:textColor="@color/black"
+                android:textColor="@color/white"
                 android:textSize="35sp" />
 
             <TextView
@@ -2101,7 +2035,7 @@
                 android:fontFamily="sans-serif-medium"
                 android:gravity="center|start"
                 android:text="00"
-                android:textColor="@color/black"
+                android:textColor="@color/white"
                 android:textSize="35sp" />
 
         </LinearLayout>
@@ -2157,5 +2091,6 @@
             android:textColor="@color/black"
             />
     </LinearLayout>
+
 
 </RelativeLayout>

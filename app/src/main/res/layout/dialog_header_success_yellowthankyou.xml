@@ -28,7 +28,7 @@
             android:layout_width="170dp"
             android:layout_height="100dp"
             android:layout_centerHorizontal="true"
-            android:background="@drawable/vendibite_gif" />
+            android:background="@drawable/snowballlogo" />
 
 
         <TextView
